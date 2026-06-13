@@ -1,2 +1,2 @@
 # python-calculator-
-basic calculator 
+basic calculator of python 
